@@ -1,0 +1,30 @@
+PASS: 26 worksheets; 650 items; 26 unique assignment keys and rationale pages; balanced positions; all CS represented; no exact Intro/Review duplicates; local links resolve.
+B01 introduction {'A': 9, 'B': 8, 'C': 8} longest=4 shortest=7
+B01 review       {'A': 8, 'B': 8, 'C': 9} longest=7 shortest=6
+B02 introduction {'A': 8, 'B': 9, 'C': 8} longest=7 shortest=5
+B02 review       {'A': 9, 'B': 8, 'C': 8} longest=7 shortest=6
+B03 introduction {'A': 8, 'B': 8, 'C': 9} longest=4 shortest=9
+B03 review       {'A': 9, 'B': 8, 'C': 8} longest=6 shortest=6
+B04 introduction {'A': 8, 'B': 8, 'C': 9} longest=5 shortest=8
+B04 review       {'A': 8, 'B': 8, 'C': 9} longest=5 shortest=9
+B05 introduction {'A': 9, 'B': 8, 'C': 8} longest=4 shortest=8
+B05 review       {'A': 8, 'B': 8, 'C': 9} longest=4 shortest=6
+B06 introduction {'A': 8, 'B': 8, 'C': 9} longest=3 shortest=8
+B06 review       {'A': 9, 'B': 8, 'C': 8} longest=3 shortest=8
+B07 introduction {'A': 9, 'B': 8, 'C': 8} longest=2 shortest=8
+B07 review       {'A': 8, 'B': 9, 'C': 8} longest=6 shortest=5
+B08 introduction {'A': 9, 'B': 8, 'C': 8} longest=6 shortest=4
+B08 review       {'A': 8, 'B': 9, 'C': 8} longest=1 shortest=9
+B09 introduction {'A': 8, 'B': 8, 'C': 9} longest=6 shortest=8
+B09 review       {'A': 8, 'B': 8, 'C': 9} longest=4 shortest=5
+B10 introduction {'A': 8, 'B': 9, 'C': 8} longest=5 shortest=8
+B10 review       {'A': 8, 'B': 9, 'C': 8} longest=2 shortest=9
+B11 introduction {'A': 9, 'B': 8, 'C': 8} longest=2 shortest=8
+B11 review       {'A': 8, 'B': 9, 'C': 8} longest=5 shortest=8
+B12 introduction {'A': 8, 'B': 9, 'C': 8} longest=4 shortest=8
+B12 review       {'A': 8, 'B': 8, 'C': 9} longest=1 shortest=6
+B13 introduction {'A': 9, 'B': 8, 'C': 8} longest=7 shortest=5
+B13 review       {'A': 9, 'B': 8, 'C': 8} longest=1 shortest=10
+PASS deferred first-pass correction, unlimited retry, timestamp metric, merge and validation, randomization
+PASS introduction: simulated DOM/app integration, lock after miss, local reload, all initial responses before correction, ticket timestamps, first score, timing payload, restart history
+PASS review: simulated DOM/app integration, lock after miss, local reload, all initial responses before correction, ticket timestamps, first score, timing payload, restart history

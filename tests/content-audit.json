@@ -1,0 +1,458 @@
+[
+  {
+    "block": 1,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "10": 8,
+      "9": 8,
+      "8": 9
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 4,
+    "strictly_shortest": 7,
+    "max_correct_to_shortest_distractor_ratio": 1.28
+  },
+  {
+    "block": 1,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "10": 8,
+      "9": 8,
+      "8": 9
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 7,
+    "strictly_shortest": 6,
+    "max_correct_to_shortest_distractor_ratio": 1.75
+  },
+  {
+    "block": 2,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "11": 9,
+      "12": 8,
+      "13": 8
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 9,
+      "C": 8
+    },
+    "strictly_longest": 7,
+    "strictly_shortest": 5,
+    "max_correct_to_shortest_distractor_ratio": 2.25
+  },
+  {
+    "block": 2,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "13": 8,
+      "12": 8,
+      "11": 9
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 7,
+    "strictly_shortest": 6,
+    "max_correct_to_shortest_distractor_ratio": 1.7
+  },
+  {
+    "block": 3,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "14": 13,
+      "15": 12
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 4,
+    "strictly_shortest": 9,
+    "max_correct_to_shortest_distractor_ratio": 1.19
+  },
+  {
+    "block": 3,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "15": 12,
+      "14": 13
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 6,
+    "strictly_shortest": 6,
+    "max_correct_to_shortest_distractor_ratio": 1.32
+  },
+  {
+    "block": 4,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "18": 8,
+      "17": 8,
+      "16": 9
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 5,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.12
+  },
+  {
+    "block": 4,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "17": 8,
+      "16": 9,
+      "18": 8
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 5,
+    "strictly_shortest": 9,
+    "max_correct_to_shortest_distractor_ratio": 1.32
+  },
+  {
+    "block": 5,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "21": 8,
+      "19": 9,
+      "20": 8
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 4,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.5
+  },
+  {
+    "block": 5,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "21": 8,
+      "19": 9,
+      "20": 8
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 4,
+    "strictly_shortest": 6,
+    "max_correct_to_shortest_distractor_ratio": 1.46
+  },
+  {
+    "block": 6,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "22": 13,
+      "23": 12
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 3,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.16
+  },
+  {
+    "block": 6,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "22": 13,
+      "23": 12
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 3,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.25
+  },
+  {
+    "block": 7,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "24": 9,
+      "26": 8,
+      "25": 8
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 2,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.92
+  },
+  {
+    "block": 7,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "24": 8,
+      "26": 8,
+      "25": 9
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 9,
+      "C": 8
+    },
+    "strictly_longest": 6,
+    "strictly_shortest": 5,
+    "max_correct_to_shortest_distractor_ratio": 1.31
+  },
+  {
+    "block": 8,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "27": 13,
+      "28": 12
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 6,
+    "strictly_shortest": 4,
+    "max_correct_to_shortest_distractor_ratio": 1.28
+  },
+  {
+    "block": 8,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "28": 12,
+      "27": 13
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 9,
+      "C": 8
+    },
+    "strictly_longest": 1,
+    "strictly_shortest": 9,
+    "max_correct_to_shortest_distractor_ratio": 1.32
+  },
+  {
+    "block": 9,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "30": 12,
+      "29": 13
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 6,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.22
+  },
+  {
+    "block": 9,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "29": 13,
+      "30": 12
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 4,
+    "strictly_shortest": 5,
+    "max_correct_to_shortest_distractor_ratio": 1.4
+  },
+  {
+    "block": 10,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "33": 8,
+      "32": 8,
+      "31": 9
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 9,
+      "C": 8
+    },
+    "strictly_longest": 5,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.56
+  },
+  {
+    "block": 10,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "32": 8,
+      "33": 8,
+      "31": 9
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 9,
+      "C": 8
+    },
+    "strictly_longest": 2,
+    "strictly_shortest": 9,
+    "max_correct_to_shortest_distractor_ratio": 1.43
+  },
+  {
+    "block": 11,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "4": 13,
+      "5": 12
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 2,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.32
+  },
+  {
+    "block": 11,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "4": 13,
+      "5": 12
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 9,
+      "C": 8
+    },
+    "strictly_longest": 5,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.74
+  },
+  {
+    "block": 12,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "6": 13,
+      "7": 12
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 9,
+      "C": 8
+    },
+    "strictly_longest": 4,
+    "strictly_shortest": 8,
+    "max_correct_to_shortest_distractor_ratio": 1.88
+  },
+  {
+    "block": 12,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "6": 13,
+      "7": 12
+    },
+    "answer_positions": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "strictly_longest": 1,
+    "strictly_shortest": 6,
+    "max_correct_to_shortest_distractor_ratio": 1.15
+  },
+  {
+    "block": 13,
+    "type": "introduction",
+    "count": 25,
+    "standards": {
+      "3": 8,
+      "2": 8,
+      "1": 9
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 7,
+    "strictly_shortest": 5,
+    "max_correct_to_shortest_distractor_ratio": 1.41
+  },
+  {
+    "block": 13,
+    "type": "review",
+    "count": 25,
+    "standards": {
+      "1": 9,
+      "3": 8,
+      "2": 8
+    },
+    "answer_positions": {
+      "A": 9,
+      "B": 8,
+      "C": 8
+    },
+    "strictly_longest": 1,
+    "strictly_shortest": 10,
+    "max_correct_to_shortest_distractor_ratio": 1.96
+  }
+]
